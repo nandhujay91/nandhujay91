@@ -28,14 +28,7 @@ I focus on building intelligent, real-time systems that transform data into acti
 - Collaborated with data science and engineering teams to troubleshoot technical issues, integrate pipeline components and improve workflow reliability.
 - Contributed across the machine learning lifecycle, from data preparation and model development to inference and evaluation.
 
-### Data Analyst | Versatile Software, Bengaluru, India
 
-- Designed and developed SQL-based ETL pipelines to extract, transform and integrate business data for analytical reporting.
-- Built interactive Power BI dashboards to monitor operational KPIs, inventory performance and supply chain metrics.
-- Analysed inventory and supply chain data to identify demand patterns, performance gaps and opportunities for operational improvement.
-- Automated recurring data processing and reporting workflows using Python, SQL and Apache Airflow, reducing manual reporting effort.
-- Collaborated with business stakeholders and cross-functional teams to translate reporting requirements into analytical solutions.
-- Presented data-driven insights and performance reports to support operational planning and business decision-making.
 
 - 🌱 Currently exploring **MLOps and scalable AI systems**  
 - 🚀 Building **real-time data and machine learning pipelines**  
