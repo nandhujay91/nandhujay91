@@ -2,8 +2,8 @@
  <p align="center">
   <img src="./nandini_arjunan_photo.jpeg"
        alt="Nandini Arjunan"
-       width="220"
-       style="border-radius: 50%;"/>
+       width="600"/>
+</p>
 </p>
 </p>
 </div>
