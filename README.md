@@ -51,82 +51,60 @@ I focus on building intelligent, real-time systems that transform data into acti
 ---
 
 ## 🚀 **Featured Projects**
-💳 Real-Time Fraud Detection & MLOps Pipeline
+###💳 Real-Time Fraud Detection & MLOps Pipeline
 
 **[Explore the Project on GitHub](https://github.com/nandhujay91/real-time-fraud-detection-mlops.git)**
 
 An end-to-end fraud detection system that identifies potentially fraudulent credit card transactions using machine learning, real-time API inference, continuous monitoring and controlled model retraining workflows.
 
-What It Solves
+**What It Solves**
 
-Detects potentially fraudulent transactions using machine learning.
-Generates fraud risk scores for incoming transactions.
-Identifies changes in transaction data using PSI-based drift detection.
-Tracks model performance using confirmed transaction outcomes.
-Evaluates retraining eligibility and supports controlled candidate model training.
+-  Detects potentially fraudulent transactions using machine learning.
+-  Generates fraud risk scores for incoming transactions.
+-  Identifies changes in transaction data using PSI-based drift detection.
+-  Tracks model performance using confirmed transaction outcomes.
+-  Evaluates retraining eligibility and supports controlled candidate model training.
 
-My Role
+**My Role**
 
-Developed and compared Logistic Regression, Random Forest and XGBoost classification models.
-Selected a balanced Random Forest model based on precision, recall and PR-AUC.
-Built a FastAPI prediction service with PostgreSQL transaction and prediction persistence.
-Implemented PSI-based data drift detection and model performance monitoring.
-Developed retraining eligibility checks and candidate model evaluation workflows.
-Containerised the application using Docker Compose.
-Integrated Prometheus metrics and Grafana monitoring.
-Implemented automated testing using Pytest.
+-  Developed and compared Logistic Regression, Random Forest and XGBoost classification models.
+-  Selected a balanced Random Forest model based on precision, recall and PR-AUC.
+-  Built a FastAPI prediction service with PostgreSQL transaction and prediction persistence.
+-  Implemented PSI-based data drift detection and model performance monitoring.
+-  Developed retraining eligibility checks and candidate model evaluation workflows.
+-  Containerised the application using Docker Compose.
+-  Integrated Prometheus metrics and Grafana monitoring.
+-  Implemented automated testing using Pytest.
 
-Key Features
-Imbalanced Fraud Classification
-Random Forest, Logistic Regression and XGBoost
-Fraud Risk Scoring
-Chronological Train, Validation and Test Splitting
-FastAPI REST API
-PostgreSQL Data Persistence
-PSI-Based Data Drift Detection
-Model Performance Monitoring
-Transaction Feedback Collection
-Retraining Eligibility Assessment
-Candidate Model Training and Evaluation
-Prometheus Metrics
-Grafana Monitoring
-Docker Compose Deployment
-Automated Testing with Pytest
+**Key Features**
+-  Imbalanced Fraud Classification
+-  Random Forest, Logistic Regression and XGBoost
+-  Fraud Risk Scoring
+-  Chronological Train, Validation and Test Splitting
+-  FastAPI REST API
+-  PostgreSQL Data Persistence
+-  PSI-Based Data Drift Detection
+-  Model Performance Monitoring
+-  Transaction Feedback Collection
+-  Retraining Eligibility Assessment
+-  Candidate Model Training and Evaluation
+-  Prometheus Metrics
+-  Grafana Monitoring
+-  Docker Compose Deployment
+-  Automated Testing with Pytest
 
-Key Results
-284,807 transactions analysed.
-75% fraud recall on the chronological hold-out test set.
-78% precision on the chronological hold-out test set.
-0.7647 F1-score on the chronological hold-out test set.
-0.7787 PR-AUC on the chronological hold-out test set.
+**Key Results**
+-  284,807 transactions analysed.
+-  75% fraud recall on the chronological hold-out test set.
+-  78% precision on the chronological hold-out test set.
+-  0.7647 F1-score on the chronological hold-out test set.
+-  0.7787 PR-AUC on the chronological hold-out test set.
 
 **Tech Stack**
 
-**Programming Languages & Data Processing**
+**Tech Stack**
 
-\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/> \</p>
-
-**Machine Learning & Model Development**
-
-\<p>   \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/XGBoost-189F5B?style=for-the-badge&logo=xgboost&logoColor=white](https://img.shields.io/badge/XGBoost-189F5B?style=for-the-badge\&logo=xgboost\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Imbalanced--learn-4B77BE?style=for-the-badge](https://img.shields.io/badge/Imbalanced--learn-4B77BE?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Joblib-3776AB?style=for-the-badge](https://img.shields.io/badge/Joblib-3776AB?style=for-the-badge)"/> \</p>
-
-**Backend Development & Database**
-
-\<p>   \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Uvicorn-4051B5?style=for-the-badge](https://img.shields.io/badge/Uvicorn-4051B5?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge\&logo=sqlalchemy\&logoColor=white)"/> \</p>
-
-**MLOps, Monitoring & Deployment**
-
-\<p>   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge\&logo=prometheus\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge\&logo=grafana\&logoColor=white)"/> \</p>
-
-**Testing, Version Control & Development Tools**
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge\&logo=pytest\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Git_LFS-F64935?style=for-the-badge&logo=gitlfs&logoColor=white](https://img.shields.io/badge/Git_LFS-F64935?style=for-the-badge\&logo=gitlfs\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/uv-6C47FF?style=for-the-badge](https://img.shields.io/badge/uv-6C47FF?style=for-the-badge)"/>
-\</p>
+\<p align="left">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/XGBoost-189F5B?style=for-the-badge&logo=xgboost&logoColor=white](https://img.shields.io/badge/XGBoost-189F5B?style=for-the-badge\&logo=xgboost\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge\&logo=sqlalchemy\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge\&logo=prometheus\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge\&logo=grafana\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge\&logo=pytest\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/uv-6C47FF?style=for-the-badge](https://img.shields.io/badge/uv-6C47FF?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</p>
 
 
 ### 🏥 Diabetes 30-Day Hospital Readmission Prediction
