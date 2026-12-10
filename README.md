@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="https://media.giphy.com/media/LXoFuds81sEDJkUDkf/giphy.gif" width="60%"/>
+  <p align="center">
+  <img src="./nandini_arjunan_photo.jpeg"
+       alt="Nandini Arjunan"
+       width="180"/>
+</p>
 </div>
 
 <div align="center">
