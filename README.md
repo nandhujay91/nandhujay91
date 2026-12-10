@@ -102,8 +102,6 @@ An end-to-end fraud detection system that identifies potentially fraudulent cred
 
 **Tech Stack**
 
-**Tech Stack**
-
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
