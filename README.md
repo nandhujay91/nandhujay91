@@ -51,7 +51,7 @@ I focus on building intelligent, real-time systems that transform data into acti
 ---
 
 ## 🚀 **Featured Projects**
-###💳 Real-Time Fraud Detection & MLOps Pipeline
+### 💳 Real-Time Fraud Detection & MLOps Pipeline
 
 **[Explore the Project on GitHub](https://github.com/nandhujay91/real-time-fraud-detection-mlops.git)**
 
