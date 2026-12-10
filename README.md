@@ -1,8 +1,10 @@
 <div align="center">
-  <p align="center">
+ <p align="center">
   <img src="./nandini_arjunan_photo.jpeg"
        alt="Nandini Arjunan"
-       width="180"/>
+       width="220"
+       style="border-radius: 50%;"/>
+</p>
 </p>
 </div>
 
