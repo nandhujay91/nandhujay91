@@ -57,6 +57,79 @@ I focus on building intelligent, real-time systems that transform data into acti
 ---
 
 ## 🚀 **Featured Projects**
+### 🤖 Enterprise RAG Platform | AI Engineering
+
+**Explore the Project on GitHub:**  
+https://github.com/nandhujay91/enterprise-rag-platform
+
+An end-to-end Retrieval-Augmented Generation (RAG) platform that uses hybrid search, vector databases and Large Language Models to answer questions from business documents. The initial use case focuses on Amazon UK customer support, with an architecture designed for reuse across business domains.
+
+**What It Solves**
+
+- Finds relevant information across customer support documents.
+- Answers questions about refunds, returns, delivery, orders and payments.
+- Reduces manual document searching.
+- Provides answers grounded in retrieved document content.
+- Supports measurable retrieval quality evaluation.
+
+**My Role**
+
+- Designed and developed the end-to-end RAG pipeline using Python.
+- Implemented document ingestion, text extraction and metadata preservation.
+- Developed configurable text chunking and embedding generation.
+- Integrated PostgreSQL and pgvector for vector storage.
+- Implemented hybrid retrieval using semantic search and PostgreSQL full-text search.
+- Applied Reciprocal Rank Fusion (RRF) and relevance filtering.
+- Integrated a local LLM using Ollama and Qwen2.5.
+- Developed a FastAPI service for question answering.
+- Implemented retrieval evaluation using Precision@K and Recall@K.
+- Added automated testing and structured logging.
+
+**Key Features**
+
+- Document Ingestion and Processing
+- Recursive Text Chunking
+- Semantic Embeddings
+- PostgreSQL and pgvector
+- Hybrid Search
+- Reciprocal Rank Fusion (RRF)
+- Intent-Based Retrieval
+- Relevance Filtering
+- LLM-Powered Question Answering
+- FastAPI REST API
+- Retrieval Evaluation
+- Automated Testing with Pytest
+
+**Key Results**
+
+- 7 Amazon UK customer-support documents ingested.
+- 25 document chunks generated and indexed.
+- 76.67% Precision@5.
+- 93.33% Recall@5.
+- 6 manually labelled evaluation questions.
+- Complete automated test suite passed.
+
+**Tech Stack**
+
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Sentence_Transformers-FFB000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Qwen2.5-6E56CF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/BeautifulSoup-4B8BBE?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Structlog-444444?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/uv-6C47FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
+
+
 ### 💳 Real-Time Fraud Detection & MLOps Pipeline
 
 **[Explore the Project on GitHub](https://github.com/nandhujay91/real-time-fraud-detection-mlops.git)**
