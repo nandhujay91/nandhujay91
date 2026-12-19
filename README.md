@@ -22,6 +22,7 @@ I focus on building intelligent, real-time systems that transform data into acti
 Quick navigation for hiring managers and technical recruiters.
 
 ### 🤖 AI & Generative AI
+- [AI Data Analyst Agent](#ai-data-analyst-agent)
 - [Enterprise RAG Platform](#enterprise-rag-platform)
 
 ### 🧠 Machine Learning & MLOps
@@ -82,8 +83,67 @@ Quick navigation for hiring managers and technical recruiters.
 
 # 🚀 Featured Projects
 
+<a id="ai-data-analyst-agent"></a>
+## 🤖 1. AI Data Analyst Agent | LLM, Natural Language to SQL
+
+**[Explore the Project on GitHub](https://github.com/nandhujay91/ai-data-analyst-agent)**
+
+An AI-powered data analyst that allows users to ask questions about business data in natural language and receive answers based on SQL queries. The application uses a locally running Ollama model (Qwen 2.5) and a SQLite database containing approximately 14.3 million e-commerce records across seven related tables.
+
+### What It Solves
+
+- Enables users to explore structured e-commerce data without writing SQL manually.
+- Converts natural-language business questions into SQL queries.
+- Executes analytical queries against a relational SQLite database.
+- Returns query results as readable natural-language answers.
+
+### My Role
+
+- Built a single-agent AI Data Analyst application using Python, Ollama and Qwen 2.5.
+- Integrated LLM tool calling with a SQL execution tool.
+- Loaded and validated a 14.3-million-record Hugging Face e-commerce dataset across seven related tables.
+- Implemented read-only SQL execution to prevent database modification operations.
+- Added SQL error handling and validation of generated answers against query results.
+- Tested analytical queries involving filtering, aggregation, sorting and multi-table JOINs.
+
+### Key Features
+
+- Natural Language to SQL
+- Local LLM Integration with Ollama
+- Qwen 2.5
+- Single-Agent Architecture
+- LLM Tool Calling
+- SQLite Database
+- Read-Only SQL Execution
+- SQL Error Handling
+- Query Result Validation
+- Multi-Table JOINs and Aggregations
+
+### Key Results
+
+- **14,328,942** records across seven related tables.
+- **7** relational e-commerce tables loaded into SQLite.
+- **1** AI agent connected to a SQL execution tool.
+- Successfully tested customer, order and spending analysis queries.
+
+### Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Qwen2.5-6E56CF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PyArrow-3775A9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/uv-6C47FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
+
+---
+
 <a id="enterprise-rag-platform"></a>
-## 🤖 1. Enterprise RAG Platform | AI Engineering
+## 🤖 2. Enterprise RAG Platform | AI Engineering
 
 **[Explore the Project on GitHub](https://github.com/nandhujay91/enterprise-rag-platform)**
 
@@ -156,7 +216,7 @@ An end-to-end Retrieval-Augmented Generation (RAG) platform that uses hybrid sea
 ---
 
 <a id="fraud-detection"></a>
-## 💳 2. Real-Time Fraud Detection & MLOps Pipeline
+## 💳 3. Real-Time Fraud Detection & MLOps Pipeline
 
 **[Explore the Project on GitHub](https://github.com/nandhujay91/real-time-fraud-detection-mlops)**
 
@@ -228,7 +288,7 @@ An end-to-end fraud detection system that identifies potentially fraudulent cred
 ---
 
 <a id="diabetes-readmission"></a>
-## 🏥 3. Diabetes 30-Day Hospital Readmission Prediction
+## 🏥 4. Diabetes 30-Day Hospital Readmission Prediction
 
 **[Explore the Project on GitHub](https://github.com/nandhujay91/diabetes-30-day-readmission-prediction)**
 
@@ -297,7 +357,7 @@ An end-to-end healthcare machine learning project that predicts the probability 
 ---
 
 <a id="customer-churn"></a>
-## 📉 4. Customer Churn Prediction | Cost-Optimized MLOps Pipeline
+## 📉 5. Customer Churn Prediction | Cost-Optimized MLOps Pipeline
 
 **[Explore the Project on GitHub](https://github.com/nandhujay91/customer-churn-prediction)**
 
@@ -346,7 +406,7 @@ A production-style ML system that predicts telecom customer churn using cost-bas
 ---
 
 <a id="sales-analytics"></a>
-## 📊 5. Sales Analytics | dbt & Power BI
+## 📊 6. Sales Analytics | dbt & Power BI
 
 **[Explore the Project on GitHub](https://github.com/nandhujay91/sales-analytics-dbt-powerbi)**
 
@@ -396,7 +456,7 @@ An end-to-end analytics engineering project that transforms raw e-commerce data 
 ---
 
 <a id="housing-ml"></a>
-## 🏠 6. Housing Price Prediction | End-to-End ML Project
+## 🏠 7. Housing Price Prediction | End-to-End ML Project
 
 **[Explore the Project on GitHub](https://github.com/nandhujay91/Regression_ML_EndtoEnd)**
 
@@ -449,7 +509,7 @@ A production-ready machine learning system for housing price prediction built wi
 ---
 
 <a id="biosignal-classification"></a>
-## 🔬 7. Biosignal Classification System | Edge AI
+## 🔬 8. Biosignal Classification System | Edge AI
 
 **[Explore the Project on GitHub](https://github.com/nandhujay91/biosignal-classification-edge-ai)**
 
@@ -487,7 +547,7 @@ A real-time biosignal processing system designed to classify patient conditions 
 ---
 
 <a id="stroke-prediction"></a>
-## 🚑 8. Production-Grade Real-Time Stroke Risk Prediction System | MLOps, Airflow & Monitoring
+## 🚑 9. Production-Grade Real-Time Stroke Risk Prediction System | MLOps, Airflow & Monitoring
 
 **[Explore the Project on GitHub](https://github.com/nandhujay91/Production-Grade-Real-Time-Stroke-Risk-Prediction-System-with-MLOps-Airflow-and-Monitoring)**
 
@@ -530,7 +590,7 @@ An end-to-end ML system for predicting stroke risk using real-time APIs, schedul
 ---
 
 <a id="metro-navigation"></a>
-## 🚇 9. Metro Navigation System
+## 🚇 10. Metro Navigation System
 
 **[Explore the Project on GitHub](https://github.com/nandhujay91/Metro_navigation_system)**
 
@@ -566,7 +626,7 @@ A multi-database system designed to efficiently manage metro navigation and rout
 ---
 
 <a id="blood-cancer"></a>
-## 🧬 10. AI-Driven Blood Cancer Detection
+## 🧬 11. AI-Driven Blood Cancer Detection
 
 **[Explore the Project on GitHub](https://github.com/nandhujay91/Blood_cancer_CNN)**
 
@@ -604,7 +664,7 @@ A deep learning-based system for classifying blood cell images using Convolution
 ---
 
 <a id="inventory-intelligence"></a>
-## 📦 11. Inventory ABC-XYZ Intelligence
+## 📦 12. Inventory ABC-XYZ Intelligence
 
 **[Explore the Project on GitHub](https://github.com/nandhujay91/Inventory-ABCXYZ-Intelligence)**
 
